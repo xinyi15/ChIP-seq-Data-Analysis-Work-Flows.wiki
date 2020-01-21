@@ -1,9 +1,11 @@
+We can convert an alignment of reads or fragments(BAM file) into a coverage track (bigWig). The coverage is calculated as the number of reads per bin, where bins are short consecutive counting windows of a defined size. It is possible to extended the length of the reads to better reflect the actual fragment length.
+
 ## a. Connect to Longleaf 
 1. Change your current directory to Your /pine directory.
 ```
 cd /pine/scr/<o>/<n>/<onyen> (the “o/n/” are the first two letters of your ONYEN)
 ```
-2. Load packages
+2. Load packages(The bash code is here: [code file]( https://github.com/xinyi15/ChIP-seq-Data-Analysis-Work-Flows/blob/master/scr/ChIP_seq_pipeline_2(bw).sh))
 
 ```
 module load bowtie2
@@ -22,11 +24,11 @@ eg:  f=SRR5385276
 
 * Note:
 
-     - -x: /path/to/genome_indices_directory
+     - -binSize: Size of the bins
 
-     - -U: /path/to/FASTQ_file 
+     - -smoothLength: The smooth length defines a window, larger than the binSize, to average the number of reads.
 
-     - -S: /path/to/output/SAM_file 
+     - -normalizeUsing: Use the entered methods to normalize the number of reads per bin. BPM = Bins Per Million mapped reads.
 ```
 bamCoverage -b <Input>/${f}.sam.filtered.sam.bam.sorted.bam.nodup.bam \
 -o <Output>/${f}.bw \
