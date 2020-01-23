@@ -1,4 +1,12 @@
 ![alt text](https://github.com/xinyi15/ChIP-seq-Data-Analysis-Work-Flows/blob/master/figures/pic_02.png)
+## Summary
+
+* FASTQ: FASTA with quality
+* SAM: Sequence alignment/ Map format
+* BAM: Binary sequence alignment/ Map format
+* BED: Basic genome interval( 0-based coordinates)
+* BW: Tab-limited format to represent values, usually associated with a set of genome coordinates( 0-based coordinates)
+
 
 ## FASTQ
 1.  typical file extension: .fastq, .fq; often gzipped (–> .fastq.gz)
@@ -74,6 +82,7 @@ chr1    4797973 4836816 NM_008866    Lypla1 +
 
 ## d. Others
 References: 
-1.  https://deeptools.readthedocs.io/en/develop/content/help_glossary.html
-2. https://genome.sph.umich.edu/wiki/SAM
-3. http://samtools.github.io/hts-specs/SAMv1.pdf
+1. Summary: https://deeptools.readthedocs.io/en/develop/content/help_glossary.html
+2. SAM: https://genome.sph.umich.edu/wiki/SAM
+3. SAM: http://samtools.github.io/hts-specs/SAMv1.pdf
+4. https://github.com/hbctraining/Intro-to-rnaseq-hpc-O2/blob/master/lectures/NGS_workflows.pdf
